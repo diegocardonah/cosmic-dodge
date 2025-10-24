@@ -1,16 +1,26 @@
 ---
-
+import Game from '../components/Game';
 ---
 
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Cosmic Dodge - Juego Espacial</title>
+		<meta name="description" content="Esquiva asteroides espaciales en este emocionante juego con 3 niveles de dificultad" />
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<Game client:load />
 	</body>
 </html>
+
+<style is:global>
+	body {
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+	}
+</style>
